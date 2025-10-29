@@ -1,0 +1,9 @@
+databaseChangeLog:
+  # Include version 1.0 changes
+  - changeSet:
+      id: 0001-students-table-create
+      author: orkanbakis
+      changes:
+        - sqlFile:
+            path: db/changelog/v1.0/001-create-students-table.sql
+
